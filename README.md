@@ -1,6 +1,6 @@
 <p align="center"><img src="./banner.svg" width="800" alt="Zenith Gupta profile banner"></p>
 
-I'm Zenith, a CS student at IIIT Vadodara’s Diu campus. I build websites for clients. Outside that, I’ve been tinkering with language models and reading through Firecracker’s snapshot code.
+I'm Zenith, a CS student at IIIT Vadodara. I build websites for clients. Outside that, I’ve been tinkering with language models and open source contributions.
 
 [LinkedIn](https://www.linkedin.com/in/zenith-gupta-949a901b9/) · [LeetCode](https://leetcode.com/u/Zonite/)
 
