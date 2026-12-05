@@ -14,8 +14,8 @@ I'm Zenith, a CS student at IIIT Vadodara. I build websites for clients. Outside
 
 | Client work | What I built |
 | --- | --- |
-| [Authentic Parathas](https://github.com/ZenithGupta/Authentic-Foods-Website-) | An ordering site for a cloud kitchen serving two companies. It tracks Cashfree payments and saves the kitchen 3–4 hours of manual work a day. [Visit the site](https://authenticparathas.in/) |
-| [Food ordering website](https://github.com/ZenithGupta/Food-ordering-website) | An online food ordering site I built for an international client. [Visit the site](https://www.indianaroma.nl/) |
+| [Authentic Parathas](https://github.com/ZenithGupta/Authentic-Foods-Website-) | An ordering site for a cloud kitchen serving two companies. Appears on top Google Search if we search "Authentic Parathas" in Banglore. [Visit the site](https://authenticparathas.in/) |
+| [Food ordering website](https://github.com/ZenithGupta/Food-ordering-website) | An online food ordering site I built for an international client based in Netherlands. Appears on top Google Search if we search "Indian Aroma nl" in India [Visit the site](https://www.indianaroma.nl/) |
 
 ## Projects
 
